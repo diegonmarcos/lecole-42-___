@@ -18,15 +18,15 @@ Project master for the 42 coursework (private). `repos.json` lists the ten lecol
 
 | Code | Repo | Visibility | Description |
 |---|---|---|---|
-| `5.1.1.1` | [lecole-42_back-Algo](https://github.com/diegonmarcos/lecole-42_back-Algo) | 🌐 public | where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited` |
-| `5.2.1.1` | [lecole-42_back-Graphic](https://github.com/diegonmarcos/lecole-42_back-Graphic) | 🌐 public | Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy. |
-| `5.3.1.1` | [lecole-42_back-System](https://github.com/diegonmarcos/lecole-42_back-System) | 🌐 public | The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers." |
-| `5.4.1.1` | [lecole-42_ops-Mylibs](https://github.com/diegonmarcos/lecole-42_ops-Mylibs) | 🌐 public | __"Every library has its first book, but not the last"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation. |
-| `5.5.1.1` | [lecole-42-projects](https://github.com/diegonmarcos/lecole-42-projects) | 🔒 private |  |
-| `5.6.1.1` | [lecole-42_ml-Agentic](https://github.com/diegonmarcos/lecole-42_ml-Agentic) | 🌐 public | It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out. |
-| `5.7.1.1` | [lecole-42_ml-DataScience](https://github.com/diegonmarcos/lecole-42_ml-DataScience) | 🌐 public | Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos). |
-| `5.8.1.1` | [lecole-42_ml-MachineLearning](https://github.com/diegonmarcos/lecole-42_ml-MachineLearning) | 🌐 public | "Where I teach computers to be smart so I don't have to be." |
-| `5.9.1.1` | [lecole-42_cyber-Cyberwarfare](https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare) | 🌐 public |  |
+| `5.1.1.1` | [lecole-42_back-algo](https://github.com/diegonmarcos/lecole-42_back-algo) | 🌐 public | where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited` |
+| `5.2.1.1` | [lecole-42_back-graphic](https://github.com/diegonmarcos/lecole-42_back-graphic) | 🌐 public | Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy. |
+| `5.3.1.1` | [lecole-42_back-system](https://github.com/diegonmarcos/lecole-42_back-system) | 🌐 public | The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers." |
+| `5.4.1.1` | [lecole-42_ops-mylibs](https://github.com/diegonmarcos/lecole-42_ops-mylibs) | 🌐 public | __"Every library has its first book, but not the last"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation. |
+| `5.5.1.1` | [lecole-42_projects](https://github.com/diegonmarcos/lecole-42_projects) | 🔒 private |  |
+| `5.6.1.1` | [lecole-42_ml-agentic](https://github.com/diegonmarcos/lecole-42_ml-agentic) | 🌐 public | It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out. |
+| `5.7.1.1` | [lecole-42_ml-datascience](https://github.com/diegonmarcos/lecole-42_ml-datascience) | 🌐 public | Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos). |
+| `5.8.1.1` | [lecole-42_ml-machinelearning](https://github.com/diegonmarcos/lecole-42_ml-machinelearning) | 🌐 public | "Where I teach computers to be smart so I don't have to be." |
+| `5.9.1.1` | [lecole-42_cyber-cyberwarfare](https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare) | 🌐 public |  |
 | `5.10.1.1` | [lecole-42_dev](https://github.com/diegonmarcos/lecole-42_dev) | 🔒 private |  |
 
 ## Usage

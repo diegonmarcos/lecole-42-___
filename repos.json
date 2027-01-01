@@ -7,34 +7,54 @@
   "groups": {},
   "repos": [
     {
-      "name": "lecole-42-projects",
-      "url": "git@github.com:diegonmarcos/lecole-42-projects.git",
+      "name": "lecole-42_projects",
+      "url": "git@github.com:diegonmarcos/lecole-42_projects.git",
       "private": true,
-      "doc": "The 42 curriculum itself."
+      "doc": "The 42 curriculum itself.",
+      "renamed_from": [
+        "lecole42",
+        "lecole-42-projects"
+      ]
     },
     {
-      "name": "lecole-42_back-Algo",
-      "url": "git@github.com:diegonmarcos/lecole-42_back-Algo.git",
+      "name": "lecole-42_back-algo",
+      "url": "git@github.com:diegonmarcos/lecole-42_back-algo.git",
       "private": false,
-      "doc": "Algorithms coursework."
+      "doc": "Algorithms coursework.",
+      "renamed_from": [
+        "back-Algo",
+        "lecole-42_back-Algo"
+      ]
     },
     {
-      "name": "lecole-42_back-Graphic",
-      "url": "git@github.com:diegonmarcos/lecole-42_back-Graphic.git",
+      "name": "lecole-42_back-graphic",
+      "url": "git@github.com:diegonmarcos/lecole-42_back-graphic.git",
       "private": false,
-      "doc": "Graphics coursework."
+      "doc": "Graphics coursework.",
+      "renamed_from": [
+        "back-Graphic",
+        "lecole-42_back-Graphic"
+      ]
     },
     {
-      "name": "lecole-42_back-System",
-      "url": "git@github.com:diegonmarcos/lecole-42_back-System.git",
+      "name": "lecole-42_back-system",
+      "url": "git@github.com:diegonmarcos/lecole-42_back-system.git",
       "private": false,
-      "doc": "Systems coursework."
+      "doc": "Systems coursework.",
+      "renamed_from": [
+        "back-System",
+        "lecole-42_back-System"
+      ]
     },
     {
-      "name": "lecole-42_cyber-Cyberwarfare",
-      "url": "git@github.com:diegonmarcos/lecole-42_cyber-Cyberwarfare.git",
+      "name": "lecole-42_cyber-cyberwarfare",
+      "url": "git@github.com:diegonmarcos/lecole-42_cyber-cyberwarfare.git",
       "private": false,
-      "doc": "Security coursework."
+      "doc": "Security coursework.",
+      "renamed_from": [
+        "cyber-Cyberwarfare",
+        "lecole-42_cyber-Cyberwarfare"
+      ]
     },
     {
       "name": "lecole-42_dev",
@@ -43,28 +63,44 @@
       "doc": "Scratch and experiments."
     },
     {
-      "name": "lecole-42_ml-Agentic",
-      "url": "git@github.com:diegonmarcos/lecole-42_ml-Agentic.git",
+      "name": "lecole-42_ml-agentic",
+      "url": "git@github.com:diegonmarcos/lecole-42_ml-agentic.git",
       "private": false,
-      "doc": "Agentic-AI work."
+      "doc": "Agentic-AI work.",
+      "renamed_from": [
+        "ml-Agentic",
+        "lecole-42_ml-Agentic"
+      ]
     },
     {
-      "name": "lecole-42_ml-DataScience",
-      "url": "git@github.com:diegonmarcos/lecole-42_ml-DataScience.git",
+      "name": "lecole-42_ml-datascience",
+      "url": "git@github.com:diegonmarcos/lecole-42_ml-datascience.git",
       "private": false,
-      "doc": "Data-science work. Was the whole of the b_data_science group, which held one repo and then none."
+      "doc": "Data-science work. Was the whole of the b_data_science group, which held one repo and then none.",
+      "renamed_from": [
+        "ml-DataScience",
+        "lecole-42_ml-DataScience"
+      ]
     },
     {
-      "name": "lecole-42_ml-MachineLearning",
-      "url": "git@github.com:diegonmarcos/lecole-42_ml-MachineLearning.git",
+      "name": "lecole-42_ml-machinelearning",
+      "url": "git@github.com:diegonmarcos/lecole-42_ml-machinelearning.git",
       "private": false,
-      "doc": "Machine-learning work."
+      "doc": "Machine-learning work.",
+      "renamed_from": [
+        "ml-MachineLearning",
+        "lecole-42_ml-MachineLearning"
+      ]
     },
     {
-      "name": "lecole-42_ops-Mylibs",
-      "url": "git@github.com:diegonmarcos/lecole-42_ops-Mylibs.git",
+      "name": "lecole-42_ops-mylibs",
+      "url": "git@github.com:diegonmarcos/lecole-42_ops-mylibs.git",
       "private": false,
-      "doc": "Personal libraries."
+      "doc": "Personal libraries.",
+      "renamed_from": [
+        "ops-Mylibs",
+        "lecole-42_ops-Mylibs"
+      ]
     }
   ]
 }
